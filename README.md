@@ -2,7 +2,10 @@
 
 > Map any site's API surface — systematically.
 
-A Claude Code plugin that analyses websites and produces structured, persistent API surface documentation. Built with a community-maintained knowledge base of framework-specific guides.
+> **This repository is the community hub for tech pack contributions and issues.**
+> The installable plugin now lives at [neotherapper/claude-plugins](https://github.com/neotherapper/claude-plugins/tree/main/plugins/beacon).
+
+A plugin that analyses websites and produces structured, persistent API surface documentation. Powered by a community-maintained knowledge base of framework-specific guides. Works with Claude Code, Gemini CLI, GitHub Copilot, Cursor, and OpenCode.
 
 ## What it does
 
@@ -19,9 +22,19 @@ In future sessions, ask questions about the site using `/beacon:load` and Beacon
 
 ## Install
 
-```bash
+### Claude Code
+```
 /plugin install beacon@neotherapper
 ```
+
+### Gemini CLI
+```bash
+gemini skills install https://github.com/neotherapper/claude-plugins.git \
+  --path plugins/beacon/skills
+```
+
+### GitHub Copilot / Cursor / OpenCode
+See the [full installation guide](https://github.com/neotherapper/claude-plugins/tree/main/plugins/beacon#installation).
 
 ## Quick start
 
