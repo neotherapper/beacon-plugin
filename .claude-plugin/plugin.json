@@ -1,0 +1,32 @@
+{
+  "name": "beacon",
+  "version": "0.1.0",
+  "description": "Map any site's API surface — systematically.",
+  "author": "Georgios Pilitsoglou <https://pilitsoglou.com>",
+  "homepage": "https://github.com/neotherapper/beacon-plugin",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "site-recon",
+      "description": "Analyse a website and produce structured API surface documentation in docs/research/{site}/",
+      "path": "skills/site-recon/SKILL.md"
+    },
+    {
+      "name": "site-intel",
+      "description": "Route questions about a known site to its pre-built research docs in docs/research/{site}/",
+      "path": "skills/site-intel/SKILL.md"
+    }
+  ],
+  "commands": [
+    {
+      "name": "beacon:analyze",
+      "description": "Analyse a site URL and produce full API surface documentation",
+      "path": "commands/beacon-analyze.md"
+    },
+    {
+      "name": "beacon:load",
+      "description": "Load existing research for a known site",
+      "path": "commands/beacon-load.md"
+    }
+  ]
+}
